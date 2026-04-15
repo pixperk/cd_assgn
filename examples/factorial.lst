@@ -1,0 +1,21 @@
+=== LISTING FILE ===
+
+   1 | fn factorial(n : int) : int {
+   2 |     if n <= 1 {
+   3 |         return 1
+   4 |     }
+   5 |     return n * factorial(n - 1)
+   6 | }
+   7 | 
+   8 | fn main() {
+   9 |     let num : int = 0
+  10 |     print "Enter a number:"
+  11 |     read num
+  12 |     let result : int = factorial(num)
+  13 |     print "Factorial: ", result
+  14 | }
+  15 | 
+
+=== END LISTING ===
+
+No errors found. Target code generated successfully.

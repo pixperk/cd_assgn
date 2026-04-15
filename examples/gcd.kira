@@ -1,0 +1,18 @@
+fn gcd(a : int, b : int) : int {
+    while b != 0 {
+        let temp : int = b
+        b = a % b
+        a = temp
+    }
+    return a
+}
+
+fn main() {
+    let x : int = 0
+    let y : int = 0
+    print "Enter two numbers:"
+    read x
+    read y
+    let result : int = gcd(x, y)
+    print "GCD is: ", result
+}

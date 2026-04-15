@@ -1,0 +1,18 @@
+=== LISTING FILE ===
+
+   1 | fn main() {
+   2 |     let x : int = 10
+   3 |     y = 20
+       *** [Semantic] Error at line 3, col 0: undeclared variable 'y'
+   4 |     print "Value: ", z
+       *** [Semantic] Error at line 4, col 0: undeclared variable 'z'
+   5 |     let x : int = 30
+       *** [Semantic] Error at line 5, col 0: 'x' is already declared in this scope
+   6 |     foo(1, 2, 3)
+       *** [Semantic] Error at line 6, col 0: undeclared function 'foo'
+   7 | }
+   8 | 
+
+=== END LISTING ===
+
+4 error(s) found. No target code generated.

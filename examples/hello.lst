@@ -1,0 +1,10 @@
+=== LISTING FILE ===
+
+   1 | fn main() {
+   2 |     print "Hello, World!"
+   3 | }
+   4 | 
+
+=== END LISTING ===
+
+No errors found. Target code generated successfully.

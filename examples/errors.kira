@@ -1,0 +1,7 @@
+fn main() {
+    let x : int = 10
+    y = 20
+    print "Value: ", z
+    let x : int = 30
+    foo(1, 2, 3)
+}

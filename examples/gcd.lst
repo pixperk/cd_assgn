@@ -1,0 +1,25 @@
+=== LISTING FILE ===
+
+   1 | fn gcd(a : int, b : int) : int {
+   2 |     while b != 0 {
+   3 |         let temp : int = b
+   4 |         b = a % b
+   5 |         a = temp
+   6 |     }
+   7 |     return a
+   8 | }
+   9 | 
+  10 | fn main() {
+  11 |     let x : int = 0
+  12 |     let y : int = 0
+  13 |     print "Enter two numbers:"
+  14 |     read x
+  15 |     read y
+  16 |     let result : int = gcd(x, y)
+  17 |     print "GCD is: ", result
+  18 | }
+  19 | 
+
+=== END LISTING ===
+
+No errors found. Target code generated successfully.

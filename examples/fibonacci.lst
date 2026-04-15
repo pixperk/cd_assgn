@@ -1,0 +1,27 @@
+=== LISTING FILE ===
+
+   1 | fn main() {
+   2 |     let n : int = 0
+   3 |     print "Enter number of Fibonacci terms:"
+   4 |     read n
+   5 |     let fib : int[50]
+   6 |     fib[0] = 0
+   7 |     fib[1] = 1
+   8 | 
+   9 |     let i : int = 2
+  10 |     while i < n {
+  11 |         fib[i] = fib[i - 1] + fib[i - 2]
+  12 |         i = i + 1
+  13 |     }
+  14 | 
+  15 |     let j : int = 0
+  16 |     while j < n {
+  17 |         print fib[j]
+  18 |         j = j + 1
+  19 |     }
+  20 | }
+  21 | 
+
+=== END LISTING ===
+
+No errors found. Target code generated successfully.
